@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Video Production"
+  short_description: "Consistent AI video workflow"
+  default_prompt: "Help me produce an AI-assisted video from my script and materials, with a strict visual bible, character consistency, keyframe prompts when needed, and shot-by-shot review before final export."
